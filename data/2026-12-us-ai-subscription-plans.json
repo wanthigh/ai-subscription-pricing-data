@@ -15,6 +15,7 @@
       "monthlyPriceUsd": 0,
       "billingSummary": "Free — there is no billing cycle to choose.",
       "modelAccess": "Unlimited everyday text chats with GPT-6 (including GPT-6 Luna and GPT-5 Thinking Mini, with a 27K Instant context window); advanced models and tools are limited or unavailable.",
+      "codingAndDeveloperCredits": "Limited Codex use only; no access to Plus/Pro reasoning models.",
       "usageLimitLabel": "Limited message, upload and generation allowances",
       "usageLimitDetail": "Uploads, image creation, voice chats, Deep Research, Codex and desktop ChatGPT Work are all listed as limited; everyday text chat is subject to OpenAI's abuse guardrails.",
       "verifiedLimitQuote": null,
@@ -30,6 +31,7 @@
       "monthlyPriceUsd": 8,
       "billingSummary": "Billed monthly; OpenAI says Go does not support annual billing or multi-month prepayment.",
       "modelAccess": "Everything in Free with GPT-6 Luna and GPT-5 Thinking Mini (54K Instant / 256K Reasoning context window), without Plus-level GPT-6.2 or GPT-6 Astra reasoning.",
+      "codingAndDeveloperCredits": "Go expands Python data analysis, but does not include GPT-6.2 / GPT-6 Astra reasoning or Plus-level Codex access.",
       "usageLimitLabel": "Higher allowances than Free, still dynamic",
       "usageLimitDetail": "Go gives higher eligible-feature limits than Free across image generation, file uploads, advanced data analysis and Voice with video; usage remains subject to plan limits and guardrails.",
       "verifiedLimitQuote": null,
@@ -45,6 +47,7 @@
       "monthlyPriceUsd": 20,
       "billingSummary": "Billed monthly; OpenAI says Plus does not support annual billing or multi-month prepayment.",
       "modelAccess": "Advanced reasoning models with GPT-6.2 (plus GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol and GPT-6 Luna, with a 256K Reasoning context window); current availability is shown in the model picker.",
+      "codingAndDeveloperCredits": "Expanded Codex usage, GPT-6.2 advanced reasoning, and expanded ChatGPT Work access on desktop, web and mobile.",
       "usageLimitLabel": "Dynamic usage limits",
       "usageLimitDetail": "Message caps and other limits can vary with model availability, high demand and system conditions.",
       "verifiedLimitQuote": "“To ensure a smooth experience for all users, Plus subscriptions may include usage limits such as message caps, especially during high demand. These limits may vary based on system conditions.”",
@@ -60,6 +63,7 @@
       "monthlyPriceUsd": 100,
       "billingSummary": "Billed monthly across three tiers: Pro 100 ($100/month), Pro 200 ($200/month) and Pro 500 ($500/month); no consumer annual option is listed.",
       "modelAccess": "Pro reasoning powered by GPT-6 Astra (400K Reasoning / 128K Instant context); Pro 200 adds GPT-6.2 Sol in Codex, and Pro 500 adds GPT-6 Astra Ultrafast and GPT-6.1 Sol Ultrafast.",
+      "codingAndDeveloperCredits": "Longer Codex and ChatGPT Work sessions, GPT-6 Astra Pro reasoning, and matching monthly OpenAI API credits ($100 on Pro 100, $200 on Pro 200, $500 on Pro 500; claimable after 7 active days, expiring each billing cycle without rollover).",
       "usageLimitLabel": "Choice of 3 usage tiers ($100 / $200 / $500), unlimited* text chat",
       "usageLimitDetail": "OpenAI offers three monthly Pro tiers: Pro 100 ($100/month), Pro 200 ($200/month) with more usage than Pro 100, and Pro 500 ($500/month) with the highest included usage.",
       "verifiedLimitQuote": null,
@@ -75,6 +79,7 @@
       "monthlyPriceUsd": 0,
       "billingSummary": "Free — there is no billing cycle to choose.",
       "modelAccess": "Chat on web, iOS, Android and desktop with Sonnet and Haiku (context window up to 1M tokens varying by model; Opus and Fable require paid tiers).",
+      "codingAndDeveloperCredits": "Can create and edit files with code execution, without the dedicated Claude Code inclusion that starts at Pro.",
       "usageLimitLabel": "Limited usage every five hours and every week",
       "usageLimitDetail": "Anthropic states Free has limited usage every five hours and every week, without publishing a fixed numeric message count.",
       "verifiedLimitQuote": null,
@@ -90,6 +95,7 @@
       "monthlyPriceUsd": 20,
       "billingSummary": "Monthly billing is $20. Annual billing is $200 upfront ($17/month equivalent).",
       "modelAccess": "Claude Pro includes Opus, Sonnet and Haiku (with context windows up to 1M tokens varying by model), plus Fable via usage credits.",
+      "codingAndDeveloperCredits": "Claude Pro includes Claude Code, code execution, and hand-off / scheduled tasks.",
       "usageLimitLabel": "More usage than Free every five hours and every week",
       "usageLimitDetail": "Usage varies with model choice, chat length and file size under rolling 5-hour and weekly limits; optional usage credits are supported.",
       "verifiedLimitQuote": "“Usage limits apply. How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are.”",
@@ -105,6 +111,7 @@
       "monthlyPriceUsd": 100,
       "billingSummary": "Billed monthly only at $100/month (higher 10x weekly capacity with no 5-hour limit is now sold separately as Claude Ultra at $200/month).",
       "modelAccess": "Everything in Pro (Opus, Sonnet, Haiku up to 1M context), plus Fable included up to 50% of your weekly limit.",
+      "codingAndDeveloperCredits": "Claude Code at 5x Pro usage, plus $100/month in API credits on the Claude Platform (for API/Agent SDK use rather than extra Claude Code app quota; expires each billing cycle without rollover).",
       "usageLimitLabel": "5x Pro usage every five hours and every week",
       "usageLimitDetail": "Max provides 5x the Pro plan's usage every five hours and every week, plus priority access at high-traffic times.",
       "verifiedLimitQuote": null,
@@ -120,6 +127,7 @@
       "monthlyPriceUsd": 200,
       "billingSummary": "Billed monthly only at $200/month; no annual consumer option is listed.",
       "modelAccess": "Everything in Max (Opus, Sonnet, Haiku up to 1M context, plus Fable up to 50% of weekly limits), with no 5-hour session limit for verified accounts.",
+      "codingAndDeveloperCredits": "Uninterrupted long Claude Code runs (no 5-hour cap for verified accounts) plus $200/month in Claude Platform API credits (expires each billing cycle without rollover).",
       "usageLimitLabel": "No 5-hour limit (verified accounts) and 10x Pro weekly usage",
       "usageLimitDetail": "Ultra removes the 5-hour session cap for verified accounts and provides 10x Pro's weekly usage allowance.",
       "verifiedLimitQuote": null,
@@ -135,6 +143,7 @@
       "monthlyPriceUsd": 0,
       "billingSummary": "Free — there is no billing cycle to choose.",
       "modelAccess": "Standard Gemini Apps model access without a Google AI subscription (when a subscriber reaches a plan limit, conversations continue with Flash-Lite).",
+      "codingAndDeveloperCredits": "No expanded AI Studio, Google Antigravity, Colab or Android Studio limits are included; those start on paid Google AI plans.",
       "usageLimitLabel": "Standard Gemini Apps limits",
       "usageLimitDetail": "Limits are compute-based and depend on prompt complexity, model and feature choice, and chat length; they refresh every five hours until the weekly limit.",
       "verifiedLimitQuote": null,
@@ -150,6 +159,7 @@
       "monthlyPriceUsd": 4.99,
       "billingSummary": "The verified U.S. source shows $4.99/month; no annual price is asserted here.",
       "modelAccess": "Access to Gemini 4 Hydrogen and Deep Research in Gemini, with usage at 2x the standard Gemini limits and a 128k-token context window.",
+      "codingAndDeveloperCredits": "Limited access in Google Antigravity, AI Studio and Android Studio plus 50 Colab compute units/month; monthly Google Cloud credits start at Google AI Pro.",
       "usageLimitLabel": "2x standard Gemini limits",
       "usageLimitDetail": "Usage depends on prompt complexity, model and feature choice, and chat length, at 2x the standard Gemini allowance.",
       "verifiedLimitQuote": null,
@@ -165,6 +175,7 @@
       "monthlyPriceUsd": 19.99,
       "billingSummary": "Monthly billing is $19.99/month, or $199.99/year on the U.S. annual option shown on Google One.",
       "modelAccess": "Google AI Pro includes Gemini 4 Neon in the Gemini app (plus Gemini 4 Carbon in Search AI Mode) and expanded Deep Research, at 4x the standard Gemini limits.",
+      "codingAndDeveloperCredits": "Expanded Gemini 4 Neon limits in Google Antigravity and AI Studio, 200 Colab compute units/month, expanded Android Studio limits, and $10/month in Google Cloud credits (each monthly grant valid for 12 months).",
       "usageLimitLabel": "4x standard limits, refreshing every five hours with a weekly cap",
       "usageLimitDetail": "Usage depends on prompt complexity, model and feature choice, and chat length; optional AI credits are supported if you hit a cap.",
       "verifiedLimitQuote": "“Your limit refreshes every 5 hours until you reach your weekly limit.”",
@@ -180,6 +191,7 @@
       "monthlyPriceUsd": 99.99,
       "billingSummary": "Billed monthly only at $99.99/month; Google One states Ultra plans are billed monthly only.",
       "modelAccess": "Higher access to Gemini 4 Carbon (frontier reasoning across coding, cyber and science) and Gemini 4 Neon, with 5x the usage limits of Google AI Pro.",
+      "codingAndDeveloperCredits": "Higher limits for Gemini 4 Carbon and Neon in Google Antigravity and AI Studio, 1,000 Colab compute units/month, higher Android Studio limits, and $40/month in Google Cloud credits (each monthly grant valid for 12 months).",
       "usageLimitLabel": "5x Google AI Pro limits",
       "usageLimitDetail": "Usage depends on prompt complexity, model and feature choice, and chat length, at 5x the Google AI Pro allowance.",
       "verifiedLimitQuote": null,
@@ -195,6 +207,7 @@
       "monthlyPriceUsd": 199.99,
       "billingSummary": "Billed monthly only at $199.99/month; Google One states Ultra plans are billed monthly only.",
       "modelAccess": "Highest access to Gemini 4 Carbon and Gemini 4 Neon at 20x the usage limits of Google AI Pro, with 30 TB of storage.",
+      "codingAndDeveloperCredits": "Highest limits for Gemini 4 Carbon and Neon in Google Antigravity and AI Studio, 2,000 Colab compute units/month, highest Android Studio limits, and $100/month in Google Cloud credits (each monthly grant valid for 12 months).",
       "usageLimitLabel": "20x Google AI Pro limits",
       "usageLimitDetail": "Usage depends on prompt complexity, model and feature choice, and chat length, at 20x the Google AI Pro allowance.",
       "verifiedLimitQuote": null,
@@ -240,6 +253,13 @@
       "reviewedAt": "2026-12-01"
     },
     {
+      "id": "openai-api-credits",
+      "publisherName": "OpenAI",
+      "title": "API credits benefit for eligible ChatGPT subscriptions",
+      "url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "reviewedAt": "2026-12-01"
+    },
+    {
       "id": "anthropic-pricing",
       "publisherName": "Anthropic",
       "title": "Plans & Pricing | Claude by Anthropic",
@@ -258,6 +278,13 @@
       "publisherName": "Anthropic",
       "title": "What is the Max plan?",
       "url": "https://support.claude.com/en/articles/11049741-what-is-the-max-plan",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "anthropic-api-credits",
+      "publisherName": "Anthropic",
+      "title": "API credits for Max, Ultra, and Team plans",
+      "url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
       "reviewedAt": "2026-12-01"
     },
     {
@@ -286,6 +313,13 @@
       "publisherName": "Google",
       "title": "What you need to sign in to Gemini Apps",
       "url": "https://support.google.com/gemini/answer/13278668?hl=en",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "google-developer-credits",
+      "publisherName": "Google",
+      "title": "Google Developer Program Benefits FAQ",
+      "url": "https://developers.google.com/profile/help/benefits",
       "reviewedAt": "2026-12-01"
     }
   ]

@@ -32,6 +32,12 @@ Open, source-verified snapshot of **13 individual AI subscription plans** across
 | Gemini | **Google AI Ultra 5x** | $99.99/month | 5x Google AI Pro limits | Heavy Google-ecosystem users who want Gemini 4 Carbon, 20 TB storage, $40/month Cloud credits and YouTube Premium Family. |
 | Gemini | **Google AI Ultra 20x** | $199.99/month | 20x Google AI Pro limits | The heaviest Gemini 4 Carbon, Antigravity and Google Flow power users who exhaust Ultra 5x and can use $100/month in Cloud credits. |
 
+### Bundled Monthly Developer API & Cloud Credits (Verified `2026-12-01`)
+
+- **ChatGPT Pro (`Pro 100 / 200 / 500`)**: `$100 / $200 / $500` per month in OpenAI API credits — requires 7 active paid days before first claim (prorated first cycle), expires each billing cycle with no rollover, and does not raise ChatGPT/Codex app caps.
+- **Claude Max & Ultra (`$100 / $200`)**: `$100 / $200` per month in Claude Platform API credits — covers Claude API/Managed Agents/SDK (not extra Claude Code app usage) and expires each billing cycle with no rollover.
+- **Google AI Pro & Ultra (`$19.99 / $99.99 / $199.99`)**: `$10 / $40 / $100` per month in Google Cloud & GenAI developer credits — each monthly grant remains valid for 12 months from issue date.
+
 ## Machine-Readable Files in This Repository
 
 - `data/2026-12-us-ai-subscription-plans.json` — Structured JSON snapshot with verified limit quotes and source metadata
@@ -44,13 +50,16 @@ Open, source-verified snapshot of **13 individual AI subscription plans** across
 - **OpenAI** — [Data Controls FAQ](https://help.openai.com/en/articles/7730893-data-controls-faq)
 - **OpenAI** — [What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)
 - **OpenAI** — [About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)
+- **OpenAI** — [API credits benefit for eligible ChatGPT subscriptions](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)
 - **Anthropic** — [Plans & Pricing | Claude by Anthropic](https://claude.com/pricing)
 - **Anthropic** — [What is the Pro plan?](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
 - **Anthropic** — [What is the Max plan?](https://support.claude.com/en/articles/11049741-what-is-the-max-plan)
+- **Anthropic** — [API credits for Max, Ultra, and Team plans](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers)
 - **Google** — [Google AI plans](https://one.google.com/intl/en_us/about/google-ai-plans/)
 - **Google** — [Gemini Apps limits & upgrades for Google AI subscribers](https://support.google.com/gemini/answer/16275805?hl=en)
 - **Google** — [Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en)
 - **Google** — [What you need to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668?hl=en)
+- **Google** — [Google Developer Program Benefits FAQ](https://developers.google.com/profile/help/benefits)
 
 ## License
 
