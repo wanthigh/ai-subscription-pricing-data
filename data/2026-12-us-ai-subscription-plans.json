@@ -1,0 +1,292 @@
+{
+  "dataset": "U.S. Consumer AI Subscription Pricing & Usage Limits Snapshot",
+  "publisher": "FindMyAIPlan",
+  "canonicalUrl": "https://findmyaiplan.com/",
+  "market": "United States",
+  "language": "en-US",
+  "verifiedAt": "2026-12-01",
+  "zeroAffiliatePolicy": true,
+  "plans": [
+    {
+      "id": "chatgpt-free",
+      "providerId": "openai",
+      "providerName": "ChatGPT",
+      "planName": "ChatGPT Free",
+      "monthlyPriceUsd": 0,
+      "billingSummary": "Free — there is no billing cycle to choose.",
+      "modelAccess": "Unlimited everyday text chats with GPT-6 (including GPT-6 Luna and GPT-5 Thinking Mini, with a 27K Instant context window); advanced models and tools are limited or unavailable.",
+      "usageLimitLabel": "Limited message, upload and generation allowances",
+      "usageLimitDetail": "Uploads, image creation, voice chats, Deep Research, Codex and desktop ChatGPT Work are all listed as limited; everyday text chat is subject to OpenAI's abuse guardrails.",
+      "verifiedLimitQuote": null,
+      "bestFor": "Trying ChatGPT's core chat experience at no cost before upgrading.",
+      "purchaseBoundary": "Fine for light, occasional chat; move up a tier once uploads, images or research become routine.",
+      "privacySummary": "You can turn off “Improve the model for everyone”; chats stay in history but are not used to train ChatGPT. Temporary Chats are deleted after 30 days and do not create memories."
+    },
+    {
+      "id": "chatgpt-go",
+      "providerId": "openai",
+      "providerName": "ChatGPT",
+      "planName": "ChatGPT Go",
+      "monthlyPriceUsd": 8,
+      "billingSummary": "Billed monthly; OpenAI says Go does not support annual billing or multi-month prepayment.",
+      "modelAccess": "Everything in Free with GPT-6 Luna and GPT-5 Thinking Mini (54K Instant / 256K Reasoning context window), without Plus-level GPT-6.2 or GPT-6 Astra reasoning.",
+      "usageLimitLabel": "Higher allowances than Free, still dynamic",
+      "usageLimitDetail": "Go gives higher eligible-feature limits than Free across image generation, file uploads, advanced data analysis and Voice with video; usage remains subject to plan limits and guardrails.",
+      "verifiedLimitQuote": null,
+      "bestFor": "Long, frequent everyday conversations on a small budget.",
+      "purchaseBoundary": "Choose it for higher everyday limits and longer memory; move to Plus for GPT-6.2 reasoning, expanded Deep Research or expanded Codex and ChatGPT Work.",
+      "privacySummary": "You can turn off “Improve the model for everyone”; chats stay in history but are not used to train ChatGPT. Temporary Chats are deleted after 30 days and do not create memories."
+    },
+    {
+      "id": "chatgpt-plus",
+      "providerId": "openai",
+      "providerName": "ChatGPT",
+      "planName": "ChatGPT Plus",
+      "monthlyPriceUsd": 20,
+      "billingSummary": "Billed monthly; OpenAI says Plus does not support annual billing or multi-month prepayment.",
+      "modelAccess": "Advanced reasoning models with GPT-6.2 (plus GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol and GPT-6 Luna, with a 256K Reasoning context window); current availability is shown in the model picker.",
+      "usageLimitLabel": "Dynamic usage limits",
+      "usageLimitDetail": "Message caps and other limits can vary with model availability, high demand and system conditions.",
+      "verifiedLimitQuote": "“To ensure a smooth experience for all users, Plus subscriptions may include usage limits such as message caps, especially during high demand. These limits may vary based on system conditions.”",
+      "bestFor": "One familiar subscription for mixed everyday work.",
+      "purchaseBoundary": "Choose it for breadth, not because every included tool has an unlimited allowance.",
+      "privacySummary": "You can turn off “Improve the model for everyone”; chats stay in history but are not used to train ChatGPT. Temporary Chats are deleted after 30 days and do not create memories."
+    },
+    {
+      "id": "chatgpt-pro",
+      "providerId": "openai",
+      "providerName": "ChatGPT",
+      "planName": "ChatGPT Pro",
+      "monthlyPriceUsd": 100,
+      "billingSummary": "Billed monthly across three tiers: Pro 100 ($100/month), Pro 200 ($200/month) and Pro 500 ($500/month); no consumer annual option is listed.",
+      "modelAccess": "Pro reasoning powered by GPT-6 Astra (400K Reasoning / 128K Instant context); Pro 200 adds GPT-6.2 Sol in Codex, and Pro 500 adds GPT-6 Astra Ultrafast and GPT-6.1 Sol Ultrafast.",
+      "usageLimitLabel": "Choice of 3 usage tiers ($100 / $200 / $500), unlimited* text chat",
+      "usageLimitDetail": "OpenAI offers three monthly Pro tiers: Pro 100 ($100/month), Pro 200 ($200/month) with more usage than Pro 100, and Pro 500 ($500/month) with the highest included usage.",
+      "verifiedLimitQuote": null,
+      "bestFor": "Research- and coding-heavy power users who exhaust Plus's allowances.",
+      "purchaseBoundary": "Only worth it once Plus's allowances are a real bottleneck in your weekly work.",
+      "privacySummary": "You can turn off “Improve the model for everyone”; chats stay in history but are not used to train ChatGPT. Temporary Chats are deleted after 30 days and do not create memories."
+    },
+    {
+      "id": "claude-free",
+      "providerId": "anthropic",
+      "providerName": "Claude",
+      "planName": "Claude Free",
+      "monthlyPriceUsd": 0,
+      "billingSummary": "Free — there is no billing cycle to choose.",
+      "modelAccess": "Chat on web, iOS, Android and desktop with Sonnet and Haiku (context window up to 1M tokens varying by model; Opus and Fable require paid tiers).",
+      "usageLimitLabel": "Limited usage every five hours and every week",
+      "usageLimitDetail": "Anthropic states Free has limited usage every five hours and every week, without publishing a fixed numeric message count.",
+      "verifiedLimitQuote": null,
+      "bestFor": "Trying Claude's core chat, coding and file features before paying.",
+      "purchaseBoundary": "Good for light, occasional use; move to Pro once you need Opus, Claude Code, Research or more than 5 Projects.",
+      "privacySummary": "The current Claude pricing table marks model training as opt-out for the individual plans shown, including Free."
+    },
+    {
+      "id": "claude-pro",
+      "providerId": "anthropic",
+      "providerName": "Claude",
+      "planName": "Claude Pro",
+      "monthlyPriceUsd": 20,
+      "billingSummary": "Monthly billing is $20. Annual billing is $200 upfront ($17/month equivalent).",
+      "modelAccess": "Claude Pro includes Opus, Sonnet and Haiku (with context windows up to 1M tokens varying by model), plus Fable via usage credits.",
+      "usageLimitLabel": "More usage than Free every five hours and every week",
+      "usageLimitDetail": "Usage varies with model choice, chat length and file size under rolling 5-hour and weekly limits; optional usage credits are supported.",
+      "verifiedLimitQuote": "“Usage limits apply. How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are.”",
+      "bestFor": "Coding, long documents and careful writing sessions.",
+      "purchaseBoundary": "Shortlist it for Claude Code and long-context work, while moving to Max ($100) or Ultra ($200) if 5-hour session caps interrupt daily flow.",
+      "privacySummary": "The current Claude pricing table marks model training as opt-out for Pro."
+    },
+    {
+      "id": "claude-max",
+      "providerId": "anthropic",
+      "providerName": "Claude",
+      "planName": "Claude Max",
+      "monthlyPriceUsd": 100,
+      "billingSummary": "Billed monthly only at $100/month (higher 10x weekly capacity with no 5-hour limit is now sold separately as Claude Ultra at $200/month).",
+      "modelAccess": "Everything in Pro (Opus, Sonnet, Haiku up to 1M context), plus Fable included up to 50% of your weekly limit.",
+      "usageLimitLabel": "5x Pro usage every five hours and every week",
+      "usageLimitDetail": "Max provides 5x the Pro plan's usage every five hours and every week, plus priority access at high-traffic times.",
+      "verifiedLimitQuote": null,
+      "bestFor": "All-day Claude Code and research users — especially developers who already spend up to $100/month on the Claude API.",
+      "purchaseBoundary": "Worth it when you hit Pro's 5-hour cap regularly or already use Claude Platform API credits each month.",
+      "privacySummary": "The current Claude pricing table marks model training as opt-out for Max."
+    },
+    {
+      "id": "claude-ultra",
+      "providerId": "anthropic",
+      "providerName": "Claude",
+      "planName": "Claude Ultra",
+      "monthlyPriceUsd": 200,
+      "billingSummary": "Billed monthly only at $200/month; no annual consumer option is listed.",
+      "modelAccess": "Everything in Max (Opus, Sonnet, Haiku up to 1M context, plus Fable up to 50% of weekly limits), with no 5-hour session limit for verified accounts.",
+      "usageLimitLabel": "No 5-hour limit (verified accounts) and 10x Pro weekly usage",
+      "usageLimitDetail": "Ultra removes the 5-hour session cap for verified accounts and provides 10x Pro's weekly usage allowance.",
+      "verifiedLimitQuote": null,
+      "bestFor": "Marathon Claude Code and agentic engineering sessions where hitting a 5-hour session wall is unacceptable.",
+      "purchaseBoundary": "Only upgrade past Max ($100) if Max's 5-hour window still throttles your longest tasks or you will use the extra $100/month in API credits.",
+      "privacySummary": "The current Claude pricing table marks model training as opt-out for Ultra."
+    },
+    {
+      "id": "gemini-free",
+      "providerId": "google",
+      "providerName": "Gemini",
+      "planName": "Gemini (free, with a standard Google Account)",
+      "monthlyPriceUsd": 0,
+      "billingSummary": "Free — there is no billing cycle to choose.",
+      "modelAccess": "Standard Gemini Apps model access without a Google AI subscription (when a subscriber reaches a plan limit, conversations continue with Flash-Lite).",
+      "usageLimitLabel": "Standard Gemini Apps limits",
+      "usageLimitDetail": "Limits are compute-based and depend on prompt complexity, model and feature choice, and chat length; they refresh every five hours until the weekly limit.",
+      "verifiedLimitQuote": null,
+      "bestFor": "Anyone with a Google Account who wants to try Gemini before paying for a Google AI plan.",
+      "purchaseBoundary": "Use free access while standard limits and a 32k-token context window are enough; move up when higher limits, larger context or paid-plan integrations matter.",
+      "privacySummary": "Google's Gemini Apps Privacy Hub documents data collection and use, Connected Apps, account settings, retention, deletion and export controls for any Google Account, including free use."
+    },
+    {
+      "id": "google-ai-plus",
+      "providerId": "google",
+      "providerName": "Gemini",
+      "planName": "Google AI Plus",
+      "monthlyPriceUsd": 4.99,
+      "billingSummary": "The verified U.S. source shows $4.99/month; no annual price is asserted here.",
+      "modelAccess": "Access to Gemini 4 Hydrogen and Deep Research in Gemini, with usage at 2x the standard Gemini limits and a 128k-token context window.",
+      "usageLimitLabel": "2x standard Gemini limits",
+      "usageLimitDetail": "Usage depends on prompt complexity, model and feature choice, and chat length, at 2x the standard Gemini allowance.",
+      "verifiedLimitQuote": null,
+      "bestFor": "Light Gemini users who want 400 GB of Google One storage, a 128k context window and a 2x Gemini usage bump for $4.99/month.",
+      "purchaseBoundary": "Choose it for the storage bundle and higher Gemini access; move to Pro when developer-tool limits, 1M context or Docs/Sheets AI matter.",
+      "privacySummary": "Google's Gemini Apps Privacy Hub documents data collection and use, Connected Apps, account settings, retention, deletion and export controls."
+    },
+    {
+      "id": "gemini-ai-pro",
+      "providerId": "google",
+      "providerName": "Gemini",
+      "planName": "Google AI Pro",
+      "monthlyPriceUsd": 19.99,
+      "billingSummary": "Monthly billing is $19.99/month, or $199.99/year on the U.S. annual option shown on Google One.",
+      "modelAccess": "Google AI Pro includes Gemini 4 Neon in the Gemini app (plus Gemini 4 Carbon in Search AI Mode) and expanded Deep Research, at 4x the standard Gemini limits.",
+      "usageLimitLabel": "4x standard limits, refreshing every five hours with a weekly cap",
+      "usageLimitDetail": "Usage depends on prompt complexity, model and feature choice, and chat length; optional AI credits are supported if you hit a cap.",
+      "verifiedLimitQuote": "“Your limit refreshes every 5 hours until you reach your weekly limit.”",
+      "bestFor": "Google-heavy research, Workspace documents, developer tools and multimodal work.",
+      "purchaseBoundary": "The bundle is most persuasive when its Google integrations and included 5 TB storage are genuinely useful to you.",
+      "privacySummary": "Google’s Gemini Apps Privacy Hub documents data collection and use, Connected Apps, account settings, retention, deletion and export controls."
+    },
+    {
+      "id": "google-ai-ultra-5x",
+      "providerId": "google",
+      "providerName": "Gemini",
+      "planName": "Google AI Ultra 5x",
+      "monthlyPriceUsd": 99.99,
+      "billingSummary": "Billed monthly only at $99.99/month; Google One states Ultra plans are billed monthly only.",
+      "modelAccess": "Higher access to Gemini 4 Carbon (frontier reasoning across coding, cyber and science) and Gemini 4 Neon, with 5x the usage limits of Google AI Pro.",
+      "usageLimitLabel": "5x Google AI Pro limits",
+      "usageLimitDetail": "Usage depends on prompt complexity, model and feature choice, and chat length, at 5x the Google AI Pro allowance.",
+      "verifiedLimitQuote": null,
+      "bestFor": "Heavy Google-ecosystem users who want Gemini 4 Carbon, 20 TB storage, $40/month Cloud credits and YouTube Premium Family.",
+      "purchaseBoundary": "Only worth it once you need Gemini 4 Carbon in the Gemini app, exhaust Pro's 4x limits, or already pay separately for YouTube Family and storage.",
+      "privacySummary": "Google's Gemini Apps Privacy Hub documents data collection and use, Connected Apps, account settings, retention, deletion and export controls."
+    },
+    {
+      "id": "google-ai-ultra-20x",
+      "providerId": "google",
+      "providerName": "Gemini",
+      "planName": "Google AI Ultra 20x",
+      "monthlyPriceUsd": 199.99,
+      "billingSummary": "Billed monthly only at $199.99/month; Google One states Ultra plans are billed monthly only.",
+      "modelAccess": "Highest access to Gemini 4 Carbon and Gemini 4 Neon at 20x the usage limits of Google AI Pro, with 30 TB of storage.",
+      "usageLimitLabel": "20x Google AI Pro limits",
+      "usageLimitDetail": "Usage depends on prompt complexity, model and feature choice, and chat length, at 20x the Google AI Pro allowance.",
+      "verifiedLimitQuote": null,
+      "bestFor": "The heaviest Gemini 4 Carbon, Antigravity and Google Flow power users who exhaust Ultra 5x and can use $100/month in Cloud credits.",
+      "purchaseBoundary": "Only worth it once Ultra 5x's usage is a genuine daily bottleneck, you want Project Genie, or you already spend $100/month on Google Cloud.",
+      "privacySummary": "Google's Gemini Apps Privacy Hub documents data collection and use, Connected Apps, account settings, retention, deletion and export controls."
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "openai-pricing",
+      "publisherName": "OpenAI",
+      "title": "ChatGPT pricing",
+      "url": "https://chatgpt.com/pricing/",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "openai-plus-help",
+      "publisherName": "OpenAI",
+      "title": "What is ChatGPT Plus?",
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "openai-data-controls",
+      "publisherName": "OpenAI",
+      "title": "Data Controls FAQ",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "openai-go-help",
+      "publisherName": "OpenAI",
+      "title": "What is ChatGPT Go?",
+      "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "openai-pro-help",
+      "publisherName": "OpenAI",
+      "title": "About ChatGPT Pro tiers",
+      "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "anthropic-pricing",
+      "publisherName": "Anthropic",
+      "title": "Plans & Pricing | Claude by Anthropic",
+      "url": "https://claude.com/pricing",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "anthropic-usage",
+      "publisherName": "Anthropic",
+      "title": "What is the Pro plan?",
+      "url": "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "anthropic-max-help",
+      "publisherName": "Anthropic",
+      "title": "What is the Max plan?",
+      "url": "https://support.claude.com/en/articles/11049741-what-is-the-max-plan",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "google-ai-plans",
+      "publisherName": "Google",
+      "title": "Google AI plans",
+      "url": "https://one.google.com/intl/en_us/about/google-ai-plans/",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "google-gemini-limits",
+      "publisherName": "Google",
+      "title": "Gemini Apps limits & upgrades for Google AI subscribers",
+      "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "google-gemini-privacy",
+      "publisherName": "Google",
+      "title": "Gemini Apps Privacy Hub",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "id": "google-gemini-signin",
+      "publisherName": "Google",
+      "title": "What you need to sign in to Gemini Apps",
+      "url": "https://support.google.com/gemini/answer/13278668?hl=en",
+      "reviewedAt": "2026-12-01"
+    }
+  ]
+}
